@@ -16,5 +16,10 @@ namespace helloapp_black
         {
             Console.WriteLine("hello white");
         }
+
+        static void greetBlack()
+        { 
+            Console.WriteLine("hello black");
+        }
     }
 }
